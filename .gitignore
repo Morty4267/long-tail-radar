@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+output/radar.json
+output/brief.md
+__pycache__/
